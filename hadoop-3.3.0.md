@@ -59,11 +59,11 @@ vi $HADOOP_HOME/etc/hadoop/hdfs-site.xml
         </property>
         <property>
                 <name>dfs.name.dir</name>
-                <value>file:///home/data/hadoop/hdfs/namenode</value>
+                <value>file:///home/h2y/data/hadoop/hdfs/namenode</value>
         </property>
         <property>
                 <name>dfs.data.dir</name>
-                <value>file:///home/data/hadoop/hdfs/datanode</value>
+                <value>file:///home/h2y/data/hadoop/hdfs/datanode</value>
         </property>
 </configuration>
 ```
