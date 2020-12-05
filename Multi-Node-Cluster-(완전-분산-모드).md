@@ -82,3 +82,15 @@ scp $HADOOP_HOME/etc/hadoop/* hadoop03:$HADOOP_HOME/etc/hadoop/
 ```
 # start-dfs.sh
 ```
+4. 상태 학인(master, slave 전체)
+```
+# jps
+```
+```
+NameNode
+SecondaryNameNode
+Jps
+------------------
+DataNode
+Jps
+```
