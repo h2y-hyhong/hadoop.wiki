@@ -22,3 +22,5 @@ export HADOOP_OPTS="-Djava.library.path=$HADOOP_HOME/lib/native"
 [Single Node Cluster (유사분산 모드)](https://github.com/h2y-hyhong/hadoop/wiki/Single-Node-Cluster-(%EC%9C%A0%EC%82%AC%EB%B6%84%EC%82%B0-%EB%AA%A8%EB%93%9C))
 
 [Multi Node Cluster (완전 분산 모드)](https://github.com/h2y-hyhong/hadoop/wiki/Multi-Node-Cluster-(%EC%99%84%EC%A0%84-%EB%B6%84%EC%82%B0-%EB%AA%A8%EB%93%9C))
+
+[WordCount](https://github.com/h2y-hyhong/hadoop/wiki/WordCount)
