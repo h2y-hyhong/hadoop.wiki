@@ -1,10 +1,3 @@
-ssh keygen
-```
-# ssh-keygen -t rsa
-
-# cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
-# chmod 640 ~/.ssh/authorized_keys
-```
 환경 변수
 ```
 # vi ~/.bashrc
