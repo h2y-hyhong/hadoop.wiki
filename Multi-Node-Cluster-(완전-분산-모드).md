@@ -77,6 +77,12 @@ scp $HADOOP_HOME/etc/hadoop/* hadoop03:$HADOOP_HOME/etc/hadoop/
 ```
 # firewall-cmd --permanent --add-rich-rule='rule family="ipv4" source address=192.168.122.0/24 port port="80-65535" protocol="tcp" accept'
 # firewall-cmd --reload
+
+방화벽 확인
+# firewall-cmd --list-all-zones
+
+룰 삭제 
+# firewall-cmd --permanent --remove-rich-rule='rule family="ipv4" source address=192.168.122.0/24 port port="80-65535" protocol="tcp" accept'
 ```
 3. Hadoop 시작
 ```
