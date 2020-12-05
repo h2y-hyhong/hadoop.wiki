@@ -1,0 +1,1 @@
+Single Node Cluster (유사분산 모드)
