@@ -25,3 +25,12 @@ export PATH=$PATH:$HADOOP_HOME/sbin:$HADOOP_HOME/bin
 export HADOOP_OPTS="-Djava.library.path=$HADOOP_HOME/lib/native"
 
 ```
+
+1. hadoop-env.sh
+```
+# vi $HADOOP_HOME/etc/hadoop/hadoop-env.sh
+```
+```
+export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-11.0.9.11-0.el8_2.x86_64
+```
+
