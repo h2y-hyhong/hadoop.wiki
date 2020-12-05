@@ -127,5 +127,15 @@ YARN 시작
 ```
 # jps
 ```
-
+방화벽 해제
+| Daemon | Web UI | Notes |
+|---|---|---|
+| NameNode | http://nn_host:port/ | Default HTTP port is 9870. |
+| ResourceManager | http://rm_host:port/ | Default HTTP port is 8088. |
+| MapReduce JobHistory Server | http://jhs_host:port/ | Default HTTP port is 19888.|
+```
+# firewall-cmd --permanent --add-port=9870/tcp
+# firewall-cmd --permanent --add-port=8088/tcp
+# firewall-cmd --reload
+```
 
