@@ -36,7 +36,7 @@ export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-11.0.9.11-0.el8_2.x86_64
 
 2. core-site.xml
 ```
-vi $HADOOP_HOME/etc/hadoop/core-site.xml
+# vi $HADOOP_HOME/etc/hadoop/core-site.xml
 ```
 ```
 <configuration>
@@ -49,7 +49,7 @@ vi $HADOOP_HOME/etc/hadoop/core-site.xml
 
 3. hdfs-site.xml
 ```
-vi $HADOOP_HOME/etc/hadoop/hdfs-site.xml
+# vi $HADOOP_HOME/etc/hadoop/hdfs-site.xml
 ```
 ```
 <configuration>
@@ -70,7 +70,7 @@ vi $HADOOP_HOME/etc/hadoop/hdfs-site.xml
 
 4. mapred-site.xml
 ```
-vi $HADOOP_HOME/etc/hadoop/mapred-site.xml
+# vi $HADOOP_HOME/etc/hadoop/mapred-site.xml
 ```
 ```
 <configuration>
@@ -95,7 +95,7 @@ vi $HADOOP_HOME/etc/hadoop/mapred-site.xml
 
 5. yarn-site.xml
 ```
-vi $HADOOP_HOME/etc/hadoop/yarn-site.xml
+# vi $HADOOP_HOME/etc/hadoop/yarn-site.xml
 ```
 ```
 <configuration>
@@ -108,6 +108,24 @@ vi $HADOOP_HOME/etc/hadoop/yarn-site.xml
                 <value>false</value>
         </property>
 </configuration>
+```
+
+Namenode 포맷
+```
+# hdfs namenode -format
+```
+
+hadoop 시작
+```
+# start-dfs.sh
+```
+YARN 시작
+```
+# start-yarn.sh
+```
+상태 확인
+```
+jps
 ```
 
 
