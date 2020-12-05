@@ -115,7 +115,7 @@ Namenode 포맷
 # hdfs namenode -format
 ```
 
-hadoop 시작
+Hadoop 시작
 ```
 # start-dfs.sh
 ```
@@ -138,4 +138,14 @@ YARN 시작
 # firewall-cmd --permanent --add-port=8088/tcp
 # firewall-cmd --reload
 ```
+
+Hadoop 종료
+```
+# stop-dfs.sh
+```
+YARN 시작
+```
+# stop-yarn.sh
+```
+
 
