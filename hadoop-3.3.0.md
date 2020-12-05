@@ -26,4 +26,4 @@ export HADOOP_OPTS="-Djava.library.path=$HADOOP_HOME/lib/native"
 
 ```
 
-
+[Single Node Cluster (유사분산 모드)](https://github.com/h2y-hyhong/hadoop/wiki/Single-Node-Cluster-(%EC%9C%A0%EC%82%AC%EB%B6%84%EC%82%B0-%EB%AA%A8%EB%93%9C))
