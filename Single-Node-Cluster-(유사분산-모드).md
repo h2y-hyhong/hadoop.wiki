@@ -116,7 +116,13 @@ export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-11.0.9.11-0.el8_2.x86_64
 # jps
 ```
 
-12. 방화벽 해제
+12. 테스트
+```
+# cd $HADOOP_HOME
+# yarn jar share/hadoop/mapreduce/hadoop-mapreduce-examples-3.3.0.jar pi 16 1000
+```
+
+13. 방화벽 해제
 
 | Daemon | Web UI | Notes |
 |---|---|---|
@@ -130,12 +136,12 @@ export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-11.0.9.11-0.el8_2.x86_64
 # firewall-cmd --reload
 ```
 
-13. Hadoop 종료
+14. Hadoop 종료
 ```
 # stop-dfs.sh
 ```
 
-14. YARN 시작
+15. YARN 종료
 ```
 # stop-yarn.sh
 ```
