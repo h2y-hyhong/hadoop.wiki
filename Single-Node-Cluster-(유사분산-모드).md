@@ -5,11 +5,13 @@
 # cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
 # chmod 640 ~/.ssh/authorized_keys
 ```
+
 2. namenode, datanode 경로 생성
 ```
 mkdir -p ~/data/hadoop/hdfs/namenode 
 mkdir -p ~/data/hadoop/hdfs/datanode
 ```
+
 3. hadoop-env.sh
 ```
 # vi $HADOOP_HOME/etc/hadoop/hadoop-env.sh
@@ -17,6 +19,7 @@ mkdir -p ~/data/hadoop/hdfs/datanode
 ```
 export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-11.0.9.11-0.el8_2.x86_64
 ```
+
 4. core-site.xml
 ```
 # vi $HADOOP_HOME/etc/hadoop/core-site.xml
@@ -50,6 +53,7 @@ export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-11.0.9.11-0.el8_2.x86_64
         </property>
 </configuration>
 ```
+
 6. mapred-site.xml
 ```
 # vi $HADOOP_HOME/etc/hadoop/mapred-site.xml
@@ -74,6 +78,7 @@ export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-11.0.9.11-0.el8_2.x86_64
         </property>
 </configuration>
 ```
+
 7. yarn-site.xml
 ```
 # vi $HADOOP_HOME/etc/hadoop/yarn-site.xml
@@ -90,37 +95,45 @@ export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-11.0.9.11-0.el8_2.x86_64
         </property>
 </configuration>
 ```
+
 8. Namenode 포맷
 ```
 # hdfs namenode -format
 ```
+
 9. Hadoop 시작
 ```
 # start-dfs.sh
 ```
+
 10. YARN 시작
 ```
 # start-yarn.sh
 ```
+
 11. 상태 확인
 ```
 # jps
 ```
+
 12. 방화벽 해제
 | Daemon | Web UI | Notes |
 |---|---|---|
 | NameNode | http://nn_host:port/ | Default HTTP port is 9870. |
 | ResourceManager | http://rm_host:port/ | Default HTTP port is 8088. |
 | MapReduce JobHistory Server | http://jhs_host:port/ | Default HTTP port is 19888.|
+
 ```
 # firewall-cmd --permanent --add-port=9870/tcp
 # firewall-cmd --permanent --add-port=8088/tcp
 # firewall-cmd --reload
 ```
+
 13. Hadoop 종료
 ```
 # stop-dfs.sh
 ```
+
 14. YARN 시작
 ```
 # stop-yarn.sh
