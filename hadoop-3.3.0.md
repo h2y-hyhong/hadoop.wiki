@@ -34,3 +34,80 @@ export HADOOP_OPTS="-Djava.library.path=$HADOOP_HOME/lib/native"
 export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-11.0.9.11-0.el8_2.x86_64
 ```
 
+2. core-site.xml
+```
+vi $HADOOP_HOME/etc/hadoop/core-site.xml
+```
+```
+<configuration>
+        <property>
+                <name>fs.defaultFS</name>
+                <value>hdfs://hadoop01:9000</value>
+        </property>
+</configuration>
+```
+
+3. hdfs-site.xml
+```
+vi $HADOOP_HOME/etc/hadoop/hdfs-site.xml
+```
+```
+<configuration>
+        <property>
+                <name>dfs.replication</name>
+                <value>1</value>
+        </property>
+        <property>
+                <name>dfs.name.dir</name>
+                <value>file:///home/data/hadoop/hdfs/namenode</value>
+        </property>
+        <property>
+                <name>dfs.data.dir</name>
+                <value>file:///home/data/hadoop/hdfs/datanode</value>
+        </property>
+</configuration>
+```
+
+4. mapred-site.xml
+```
+vi $HADOOP_HOME/etc/hadoop/mapred-site.xml
+```
+```
+<configuration>
+        <property>
+                <name>mapreduce.framework.name</name>
+                <value>yarn</value>
+        </property>
+        <property>
+                <name>yarn.app.mapreduce.am.env</name>
+                <value>HADOOP_MAPRED_HOME=$HADOOP_HOME</value>
+        </property>
+        <property>
+                <name>mapreduce.map.env</name>
+                <value>HADOOP_MAPRED_HOME=$HADOOP_HOME</value>
+        </property>
+        <property>
+                <name>mapreduce.reduce.env</name>
+                <value>HADOOP_MAPRED_HOME=$HADOOP_HOME</value>
+        </property>
+</configuration>
+```
+
+5. yarn-site.xml
+```
+vi $HADOOP_HOME/etc/hadoop/yarn-site.xml
+```
+```
+<configuration>
+        <property>
+                <name>yarn.nodemanager.aux-services</name>
+                <value>mapreduce_shuffle</value>
+        </property>
+        <property>
+                <name>yarn.nodemanager.vmem-check-enabled</name>
+                <value>false</value>
+        </property>
+</configuration>
+```
+
+
