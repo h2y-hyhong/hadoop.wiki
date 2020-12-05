@@ -108,6 +108,8 @@ scp $HADOOP_HOME/etc/hadoop/* hadoop03:$HADOOP_HOME/etc/hadoop/
 NameNode
 SecondaryNameNode
 Jps
+Nodemanager
+ResourceManager
 ------------------
 DataNode
 Jps
