@@ -117,6 +117,7 @@ export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-11.0.9.11-0.el8_2.x86_64
 ```
 
 12. 방화벽 해제
+
 | Daemon | Web UI | Notes |
 |---|---|---|
 | NameNode | http://nn_host:port/ | Default HTTP port is 9870. |
